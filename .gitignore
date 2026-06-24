@@ -1,0 +1,8 @@
+# IDE and Agent configuration directories
+.gemini/
+.agents/
+.vscode/
+
+# Logs
+log.txt
+*.log

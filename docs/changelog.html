@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Changelog - Tharun Thomas Eapen Portfolio</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #111;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 10px;
+        }
+        .entry {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        .date {
+            font-weight: bold;
+            color: #666;
+        }
+        .tag {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            margin-right: 8px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Project Changelog</h1>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.3.4</span>Custom Slow Smooth Glide Transitions</h3>
+        <p>Implemented an immediate, gradual, and progressive smooth scrolling loop for page transitions.</p>
+        <ul>
+            <li>Added <code>setupCustomSmoothScroll()</code> in <code>main.js</code> that intercepts hash anchor navigation clicks.</li>
+            <li>Created <code>smoothScrollTo()</code> loop executing with <code>requestAnimationFrame</code> immediately upon clicking, run over a 1600ms duration.</li>
+            <li>Applied an <code>easeInOutCubic</code> timing ease to create a slow, premium, and gentle acceleration and deceleration scrolling curve.</li>
+            <li>Bypassed custom scrolling automatically when accessibility <code>prefers-reduced-motion</code> overrides are active.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.3.3</span>Browser Level Basketball Fallback Cursor</h3>
+        <p>Configured standard CSS fallback custom cursors pointing to the basketball graphic.</p>
+        <ul>
+            <li>Added <code>cursor: url('images/basketball_image.webp'), auto;</code> on the <code>body</code> tag in <code>index.css</code>.</li>
+            <li>Added fallback custom cursors on links, buttons, and <code>.btn</code> targets to support standard basketball pointer display before JavaScript mounts or on touch screen systems.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.3.2</span>Basketball Custom Image Cursor Asset</h3>
+        <p>Replaced the custom cursor inner dot with a basketball graphic image asset.</p>
+        <ul>
+            <li>Updated <code>.custom-cursor</code> in <code>index.css</code> to load <code>images/basketball_image.webp</code>.</li>
+            <li>Configured custom dimension scales (<code>24px</code> size) and shadow drop-filter details to preserve image outlines.</li>
+            <li>Modified click and hover scaling to scale the basketball up slightly on interactive hover and squish it down (<code>scale(0.85)</code>) on click events to create a tactually responsive effect.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.3.1</span>Context-Aware Custom Cursor Shapes &amp; Click Ripples</h3>
+        <p>Added custom shapes and state responses to the custom cursor system.</p>
+        <ul>
+            <li>Implemented click-state tracking (<code>mousedown</code>/<code>mouseup</code>) that expands the cursor dot and contracts the follower ring.</li>
+            <li>Implemented hover classification in <code>main.js</code> to morph the outer circle into a pill capsule containing a <code>VIEW</code> prompt.</li>
+            <li>Added CSS morph animations in <code>index.css</code> transitioning width, height, border-radius, background-color, and typography properties.</li>
+            <li>Set up visibility toggles using <code>:has()</code> selectors to hide the inner pointer dot during capsule display.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.3.0</span>Structured Subpages & Card Simplification</h3>
+        <p>Created detailed subpages for all projects and simplified home page listings.</p>
+        <ul>
+            <li>Created 6 detailed subpages in the <code>projects/</code> directory.</li>
+            <li>Concised homepage project descriptions to single-sentence summaries and removed legacy tech tag footers.</li>
+            <li>Mapped public GitHub repositories (including <code>Sign-Language-Interpreter-with-TTS</code>, <code>CWE-Analysis</code>, <code>market-basket-analysis-using-apriori-algorithm</code>, <code>TeamA-NLU-Bot-Trainer</code>, and <code>Sustainable-grocery-recommendation-system-using-llm</code>) with appropriate profile fallback.</li>
+            <li>Configured relative resource pathways (<code>../index.css</code>, <code>../main.js</code>) on all subpages to keep layout and interactive cursor behaviors consistent.</li>
+            <li>Refined homepage cards CSS layout with flex vertical alignments and Sage Green link translate hover transitions.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.2.4</span>Interactive Custom Cursor & Background Spotlight</h3>
+        <p>Added custom pointer tracking elements and mousemove-driven background gradient spotlight.</p>
+        <ul>
+            <li>Created custom cursor dot and trailing follower ring markup and styles.</li>
+            <li>Implemented a performance-optimized mousemove listener with <code>requestAnimationFrame</code> that updates CSS variables.</li>
+            <li>Designed a radial spotlight gradient that tracks coordinates dynamically.</li>
+            <li>Added <code>pointer: fine</code> and <code>prefers-reduced-motion</code> overrides to support visual safety on mobile and accessibility platforms.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.2.3</span>Darker Darker Grey Background</h3>
+        <p>Transitioned project theme to a premium OLED Darker Darker Grey design system with Sage Green accents.</p>
+        <ul>
+            <li>Updated base background properties to a solid absolute dark grey (#0a0a0b) and white typography (#f5f7f6).</li>
+            <li>Modified headers, buttons shadows, borders, and hero radial background gradients to match the dark color spectrum.</li>
+            <li>Preserved soft Sage Green active accents and gradients.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.2.2</span>Lighter Sage Green Texture</h3>
+        <p>Transitioned project theme to a high-contrast Light Sage Green design system.</p>
+        <ul>
+            <li>Lightened background properties using warm cream-sage values and high-contrast charcoal forest text.</li>
+            <li>Adjusted site headers, button shadows, border transparencies, and hero radial background gradients.</li>
+            <li>Maintained WCAG AA compliance for accessibility contrast levels.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.2.1</span>Sage Green Color Palette</h3>
+        <p>Transitioned project theme to a curated Dark Sage Green design system.</p>
+        <ul>
+            <li>Updated core background, secondary background, card surface, text, and active accent color properties.</li>
+            <li>Created transition gradients blending sage and dark forest green tones.</li>
+            <li>Ensured WCAG AA contrast compliance across all sections.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.2.0</span>Layout Grid & Animations</h3>
+        <p>Implemented responsive grids and hardware-accelerated landing animations.</p>
+        <ul>
+            <li>Implemented mobile-first resets, base wrapper parameters, flex columns, and grid layouts.</li>
+            <li>Created composited keyframe animations (<code>opacity</code> & <code>transform</code> only) for staggered hero content entry.</li>
+            <li>Added accessibility overrides (<code>prefers-reduced-motion</code> media query) to support motion safety.</li>
+        </ul>
+    </div>
+    <div class="entry">
+        <div class="date">June 24, 2026</div>
+        <h3><span class="tag">v0.1.0</span>Project Initialization</h3>
+        <p>Initialized the foundation of the single-page portfolio application.</p>
+        <ul>
+            <li>Created root files: <code>index.html</code>, <code>index.css</code>, and <code>main.js</code>.</li>
+            <li>Created developmental logs: <code>log.txt</code> and <code>docs/project-dashboard.html</code>.</li>
+            <li>Scaffolded semantic sections with full resume data.</li>
+        </ul>
+    </div>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Dashboard - Tharun Thomas Eapen Portfolio</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            background-color: #f4f6f8;
+        }
+        h1 {
+            color: #111;
+            margin-bottom: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 24px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            margin-bottom: 24px;
+        }
+        .status-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        .status-todo { background: #e0e0e0; color: #616161; }
+        .status-in-progress { background: #fff9c4; color: #f57f17; }
+        .status-completed { background: #c8e6c9; color: #2e7d32; }
+        .progress-bar-container {
+            background: #e0e0e0;
+            border-radius: 4px;
+            height: 12px;
+            width: 100%;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+        .progress-bar {
+            background: #4caf50;
+            height: 100%;
+            width: 20%; /* Adjusted for current progress */
+            transition: width 0.3s ease;
+        }
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        li:last-child {
+            border-bottom: none;
+        }
+        .task-name {
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <h1>Project Dashboard</h1>
+    
+    <div class="card">
+        <h2>Overall Completion: 100%</h2>
+        <div class="progress-bar-container">
+            <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Current Milestone: Completed</h2>
+        <ul>
+            <li>
+                <span class="task-name">Set up responsive layouts and color themes (Stages 1-2)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Create structured project subpages and concise card summaries (Stage 3)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Implement custom cursor, tracking ring, and spotlight gradient (Stage 4)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Add scroll spy active navigation links (Stage 4)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Implement context-aware custom cursor shape morphing &amp; click ripple (Stage 6)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Integrate custom basketball pointer image asset into custom cursor (Stage 6)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+            <li>
+                <span class="task-name">Implement custom, slow smooth-glide page navigation (Stage 6)</span>
+                <span class="status-badge status-completed">Completed</span>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
